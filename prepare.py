@@ -19,7 +19,9 @@ for code, name in languages.items():
     if text.keys() != fallback.keys() or not all(isinstance(s, str) and s.strip() for s in text.values()):
         raise SystemExit(f"Missing translation for {code}")
     copyfile(path, Path("public") / path.name)
-for key in ("files", "launcher", "tasks", "quick"):
+screens = ("files", "software", "launcher", "tasks", "quick")
+for key in screens:
+    copyfile(f"images/{key}.png", f"public/images/{key}.png")
     if not fallback.get(key + "Alt"):
         raise SystemExit("Missing image description")
 html = Path("index.html").read_text()
@@ -29,7 +31,7 @@ html = html.replace('content=""', 'content="' + escape(fallback["description"]) 
 html = html.replace('src="images/files.png" alt=""', 'src="images/files.png" alt="' + escape(fallback["filesAlt"]) + '"')
 # Invalidate cached styles, scripts and screenshots together with their markup.
 copyfile("images/binderos.svg", "public/images/binderos.svg")
-for asset in ["images/binderos.svg", "site.js", "style.css", *[f"images/{key}.png" for key in ("files", "launcher", "tasks", "quick")]]:
+for asset in ["images/binderos.svg", "site.js", "style.css", *[f"images/{key}.png" for key in screens]]:
     digest = sha256(Path(asset).read_bytes()).hexdigest()[:12]
     html = html.replace(f'"{asset}"', f'"{asset}?v={digest}"')
 Path("public/index.html").write_text(html)

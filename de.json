@@ -15,6 +15,8 @@
   "dialog": "Großansicht",
   "close": "Schließen",
   "files": "Dateien",
+  "software": "Software",
+  "softwareAlt": "Software mit Kategorien und Anwendungen aus dem Debian-Katalog",
   "launcher": "App-Suche",
   "tasks": "Ressourcen",
   "quick": "Schnelleinstellungen",

@@ -53,7 +53,7 @@ dialog button { position: absolute; top: 8px; right: 8px; width: 40px; height: 4
 @media (max-width: 560px) {
   .intro { padding-top: 24px }
   #zoom svg { top: 7px; right: 7px; width: 28px; height: 28px }
-  figcaption { display: grid; grid-template-columns: 1fr 1fr; justify-items: center; text-align: center; margin-top: 14px }
+  figcaption { gap: 2px 18px; margin-top: 14px }
 }
 .status { color: #17283b; font-size: 1.18rem; font-weight: 600 }
 button:disabled { border: 0; font: inherit; font-weight: 600; background: #e8edf3; color: #546478; cursor: not-allowed }

@@ -15,6 +15,8 @@
   "dialog": "Captura a tamaño completo",
   "close": "Cerrar",
   "files": "Archivos",
+  "software": "Software",
+  "softwareAlt": "Software muestra las categorías y aplicaciones del catálogo de Debian",
   "launcher": "Lanzador",
   "tasks": "Recursos",
   "quick": "Ajustes rápidos",
