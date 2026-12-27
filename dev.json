@@ -1,0 +1,14 @@
+{
+  "preview": {
+    "version": "0.1.0-dev.0",
+    "built": "2026-12-27T18:18:45Z",
+    "bytes": 330647552,
+    "sha256": "245a4b9af631414bc295d3f95430f298f62b5ed781e469e7087352e63695950e",
+    "changes": [
+      "Die erste Live-Vorschau startet mit Labwc auf Wayland und einer zentrierten Taskleiste.",
+      "Dateimanager, App-Suche und Systemmonitor sind als native Werkzeuge dabei.",
+      "Die Oberfläche lässt sich zwischen Deutsch und Englisch umschalten."
+    ]
+  },
+  "releases": []
+}

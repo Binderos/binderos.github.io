@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BinderOS ist ein schlanker Linux-Desktop für x86-64 mit eigenen nativen Werkzeugen. Einblicke in die Live-Vorschau, Downloads und Versionshinweise.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>BinderOS – Ein schlanker Linux-Desktop</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="./"><img src="mark.svg" width="32" height="32" alt="">BinderOS</a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#desktop">Desktop</a>
+      <a href="#download">Download</a>
+      <a href="#versionen">Versionen</a>
+    </nav>
+  </header>
+  <main>
+    <section class="intro" id="desktop" aria-labelledby="heading">
+      <div>
+        <p class="eyebrow">Linux für x86-64 · Entwicklungsversion</p>
+        <h1 id="heading">Klein und flott.<br>Auch für ältere <br>Rechner.</h1>
+        <p class="lead">BinderOS ist ein schlanker Linux-Desktop mit vertrauter Bedienung. Dateimanager, Taskleiste und App-Suche sind eigene native Programme in C17.</p>
+        <a class="button" href="#download">Downloadstatus <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14m-6-6 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <figure aria-label="Bildschirmfotos aus QEMU">
+        <a id="zoom" href="images/files.png" aria-label="Bildschirmfoto vergrößern">
+          <img id="screen" width="1920" height="1080" src="images/files.png" alt="Dateimanager mit den persönlichen Ordnern">
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8V3h5m4 0h5v5M3 12v5h5m4 0h5v-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <figcaption>
+          <a href="images/files.png" aria-current="true">Dateien</a>
+          <a href="images/launcher.png">App-Suche</a>
+          <a href="images/tasks.png">Ressourcen</a>
+          <a href="images/quick.png">Schnelleinstellungen</a>
+        </figcaption>
+      </figure>
+    </section>
+    <section id="download" class="row">
+      <div><h2>Download</h2><p>Stabile Version · x86-64</p></div>
+      <div>
+        <p class="status">Stabile Version noch nicht verfügbar</p>
+        <div class="actions"><button class="button" disabled>Stabile ISO herunterladen</button></div>
+        <a href="#entwicklung">Entwicklungsversion testen ↓</a>
+      </div>
+    </section>
+    <section id="entwicklung" class="row">
+      <div><h2>Entwicklungsversion testen</h2><p id="build">Testbuild · x86-64</p></div>
+      <div>
+        <p class="warning">Dieser Teststand kann Fehler enthalten. Bitte nur in einer virtuellen Maschine ausprobieren.</p>
+        <p id="state" role="status">Der Testbuild ist noch nicht zum Download freigegeben.</p>
+        <div class="actions">
+          <a class="button" id="iso" aria-disabled="true">Test-ISO herunterladen</a>
+          <a id="release" hidden>Release auf GitHub ↗</a>
+        </div>
+        <div id="verify" hidden>SHA-256 der Test-ISO
+          <code id="digest"></code>
+          <a id="checksum" hidden>Prüfsummendatei herunterladen</a>
+        </div>
+        <details><summary>Größe und Testumgebung</summary>
+          <p id="size">Die Größe wird an der fertigen, komprimierten ISO-Datei gemessen. Sie sagt nichts über den belegten Platz nach einer Installation aus.</p>
+          <p>Die Aufnahmen zeigen Labwc auf Wayland in QEMU bei 1920 × 1080 Pixeln. Der Testbuild ist zum Ausprobieren in einer virtuellen Maschine gedacht. Wie schnell sie auf einem bestimmten Rechner läuft, hängt von der Hardware ab.</p>
+        </details>
+      </div>
+    </section>
+    <section class="row" id="versionen">
+      <div><h2>Was ist neu?</h2><p id="version">Versionsverlauf</p></div>
+      <div id="history"><p>Mit der ersten veröffentlichten Version erscheinen hier die Änderungen.</p></div>
+    </section>
+  </main>
+  <footer><span>BinderOS</span><a href="#desktop">Nach oben ↑</a></footer>
+  <dialog aria-label="Großansicht"><button aria-label="Schließen" autofocus>×</button><img alt=""></dialog>
+</body>
+</html>
