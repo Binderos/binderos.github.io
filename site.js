@@ -1,5 +1,13 @@
 'use strict';
 
+// Preserve bookmarks from before the section IDs became language-independent.
+function redirectLegacySection() {
+  if (location.hash === '#entwicklung') location.replace('#development');
+  if (location.hash === '#versionen') location.replace('#versions');
+}
+window.addEventListener('hashchange', redirectLegacySection);
+redirectLegacySection();
+
 const get = id => document.getElementById(id);
 const dialog = document.querySelector('dialog');
 const screens = [...document.querySelectorAll('figcaption a')];
