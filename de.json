@@ -8,7 +8,7 @@
   "versions": "Versionen",
   "platform": "Linux für x86-64 · Entwicklungsversion",
   "headline": "Klein und flott.\nAuch für ältere Rechner.",
-  "intro": "Du wechselst von Windows oder probierst Linux zum ersten Mal aus? BinderOS verbindet einen vertrauten Desktop mit einem schlanken Debian-System. Dateien verwalten, WLAN einrichten und Apps installieren geht per Klick.",
+  "intro": "Du wechselst von Windows oder probierst Linux zum ersten Mal aus? BinderOS verbindet ein schlankes Debian-System mit einer eigenen Oberfläche. Dateimanager, Taskleiste, App-Suche und Systemwerkzeuge entwickeln wir selbst.",
   "cta": "Downloadstatus",
   "gallery": "Bildschirmfotos aus QEMU",
   "zoom": "Bildschirmfoto vergrößern",
@@ -27,7 +27,7 @@
   "stableISO": "Stabile ISO herunterladen",
   "test": "Entwicklungsversion testen",
   "build": "Testbuild",
-  "warning": "Der Teststand kann Fehler enthalten. Probiere ihn bitte nur in einer virtuellen Maschine aus, etwa mit QEMU. So bleibt deine Festplatte unberührt, wenn du keine Laufwerke durchreichst.",
+  "warning": "Dieser Teststand kann Fehler enthalten. Probiere ihn bitte nur in einer virtuellen Maschine wie QEMU aus. Verbinde dabei keine echten Laufwerke mit der virtuellen Maschine.",
   "pending": "Dieser Testbuild ist noch nicht zum Download freigegeben.",
   "live": "Live-ISO für QEMU · x86-64 · ohne Installer. Änderungen gehen beim Neustart verloren.",
   "iso": "Test-ISO herunterladen",
@@ -43,8 +43,9 @@
   "error": "Die Versionsdaten sind gerade nicht verfügbar. Bitte lade die Seite später erneut.",
   "top": "Nach oben",
   "inside": "Was steckt in BinderOS?",
-  "tools": "Dateimanager, Taskleiste und App-Suche haben wir selbst in C17 entwickelt. Du kannst zusätzliche Programme aus den Debian-Paketquellen über die Softwareverwaltung installieren.",
+  "tools": "Die vertraute Optik ist von GNOME inspiriert. BinderOS verwendet weder die GNOME Shell noch LXDE oder MATE. Labwc verwaltet die Fenster unter Wayland. Unsere Werkzeuge schreiben wir in C17. Für die Bedienelemente vieler Apps nutzen wir GTK.",
   "languages": "Eine ISO enthält Deutsch und Englisch. Unter Einstellungen → System wählst du die Sprache und meldest dich anschließend neu an.",
   "german": "Deutsch",
-  "english": "English"
+  "english": "English",
+  "everyday": "Dateien verwalten, WLAN einrichten und Apps aktualisieren kannst du per Klick. Die Softwareverwaltung bietet dir Programme aus den Debian-Paketquellen an."
 }

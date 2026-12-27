@@ -8,7 +8,7 @@
   "versions": "Versions",
   "platform": "Linux for x86-64 · Development build",
   "headline": "Small and fast.\nBuilt for older PCs, too.",
-  "intro": "Switching from Windows or trying Linux for the first time? BinderOS combines a familiar desktop with a lightweight Debian system. Manage files, set up Wi-Fi and install apps without using the terminal.",
+  "intro": "Switching from Windows or trying Linux for the first time? BinderOS pairs a lightweight Debian system with our own desktop. We build the file manager, taskbar, app launcher and system tools ourselves.",
   "cta": "Download status",
   "gallery": "Screenshots from QEMU",
   "zoom": "Enlarge screenshot",
@@ -43,8 +43,9 @@
   "error": "Version information is unavailable. Please reload the page later.",
   "top": "Back to top",
   "inside": "What’s included in BinderOS?",
-  "tools": "We built our own file manager, taskbar and app launcher in C17. You can install more applications from the Debian repositories using the software manager.",
+  "tools": "GNOME inspired the familiar look. BinderOS uses neither GNOME Shell nor a desktop environment like LXDE or MATE. Labwc manages windows on Wayland. We write our tools in C17 and use GTK for the controls in many of our apps.",
   "languages": "One ISO includes both German and English. Choose a language under Settings → System, then sign out and back in.",
   "german": "Deutsch",
-  "english": "English"
+  "english": "English",
+  "everyday": "Manage files, set up Wi-Fi and update apps without opening a terminal. The software manager lets you install programs from the Debian repositories."
 }
