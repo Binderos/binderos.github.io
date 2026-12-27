@@ -10,6 +10,7 @@ const describe = () => {
 };
 
 screens.forEach((link, index) => link.addEventListener('click', event => {
+  if (!text) return;
   event.preventDefault();
   screens.forEach(item => item.removeAttribute('aria-current'));
   link.setAttribute('aria-current', 'true');
@@ -19,7 +20,7 @@ screens.forEach((link, index) => link.addEventListener('click', event => {
 }));
 
 get('zoom').addEventListener('click', event => {
-  if (!dialog.showModal) return;
+  if (!text || !dialog.showModal) return;
   event.preventDefault();
   dialog.querySelector('img').src = get('screen').src;
   dialog.querySelector('img').alt = get('screen').alt;
@@ -89,7 +90,10 @@ async function load(file) {
 }
 
 async function start() {
-  const [names, info] = await Promise.all([load('languages'), load('dev').catch(() => null)]);
+  const [names, info] = await Promise.all([
+    load('languages').catch(() => null), load('dev').catch(() => null)
+  ]);
+  if (!names) return; // Keep the pre-rendered page and native image links.
   const picker = get('language');
   const locales = Object.keys(names);
   const translations = new Map();
