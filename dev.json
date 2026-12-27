@@ -1,19 +1,15 @@
 {
   "preview": {
     "version": "0.1.0-dev.0",
-    "built": "2026-12-27T18:37:10Z",
-    "bytes": 330647552,
-    "sha256": "870acb1895fb1b99e87bc3216ced6d6f454cc39d4eee29830ebd7533fbd72a67",
+    "built": "2026-12-27T19:23:06Z",
+    "bytes": 330897408,
+    "sha256": "30e1569893e2f916aa0f6ba05e4d1fc550c34cd5cd8b85e5f637c25021ced20c",
     "changes": {
-      "de": [
-        "Die erste Live-Vorschau startet mit Labwc auf Wayland und einer zentrierten Taskleiste.",
-        "Dateimanager, App-Suche und Systemmonitor sind als native Werkzeuge dabei.",
-        "Die Oberfläche lässt sich zwischen Deutsch und Englisch umschalten."
-      ],
       "en": [
         "The first live preview runs Labwc on Wayland with a centered taskbar.",
         "The file manager, app launcher and system monitor are native applications.",
-        "You can switch the desktop between German and English."
+        "The live desktop starts in English with a US keyboard. You can change the language and keyboard layout separately.",
+        "The new BinderOS logo appears on the taskbar and sign-in screen. Both light and dark modes use Fluent dark cursors."
       ]
     }
   },

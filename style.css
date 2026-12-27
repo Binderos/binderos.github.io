@@ -7,7 +7,8 @@ a:hover { text-decoration: underline; text-underline-offset: .24em }
 :focus-visible { outline: 3px solid #1977d7; outline-offset: 4px }
 header,nav,.brand,footer,.actions,figcaption { display: flex; align-items: center }
 header,footer { justify-content: space-between; padding: 26px 0 }
-.brand { color: inherit; gap: .45em; font-weight: 720; font-size: 1.32rem; letter-spacing: -.04em }
+.brand img { display: block }
+.brand { color: inherit; gap: .27em; font-weight: 720; font-size: 1.32rem; letter-spacing: -.04em }
 nav { gap: clamp(18px,3vw,42px); font-weight: 500; font-size: .96rem }
 nav a { color: #33465a }
 .intro { display: grid; grid-template-columns: 39fr 61fr; gap: 5%; align-items: center; padding: clamp(54px,7vw,100px) 0 clamp(68px,8vw,116px) }
@@ -22,7 +23,7 @@ h1 { margin: 18px 0 22px; font-size: clamp(2.5rem,4.35vw,4rem); line-height: 1.0
 #screen { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: 0 9px 30px #173a681a, 0 0 0 1px #163c7021 }
 #zoom svg { position: absolute; top: 12px; right: 12px; background: #fff; color: #344861; padding: 7px; border-radius: 7px; width: 34px; height: 34px }
 figcaption { margin-top: 20px; justify-content: center; column-gap: clamp(14px,2vw,32px); flex-wrap: wrap }
-figcaption a { color: var(--muted); font-weight: 500; padding: 7px 0; font-size: .9rem; border-bottom: 2px solid transparent }
+figcaption a { text-align: center; color: var(--muted); font-weight: 500; padding: 7px 0; font-size: .9rem; border-bottom: 2px solid transparent }
 figcaption a:hover { text-decoration: none }
 figcaption a:not([aria-current]):hover { color: #263f5a }
 figcaption a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 3px }
@@ -52,7 +53,7 @@ dialog button { position: absolute; top: 8px; right: 8px; width: 40px; height: 4
 @media (max-width: 560px) {
   .intro { padding-top: 24px }
   #zoom svg { top: 7px; right: 7px; width: 28px; height: 28px }
-  figcaption { display: grid; grid-template-columns: auto auto; justify-content: space-around; text-align: center; margin-top: 14px }
+  figcaption { display: grid; grid-template-columns: 1fr 1fr; justify-items: center; text-align: center; margin-top: 14px }
 }
 .status { color: #17283b; font-size: 1.18rem; font-weight: 600 }
 button:disabled { border: 0; font: inherit; font-weight: 600; background: #e8edf3; color: #546478; cursor: not-allowed }
@@ -62,7 +63,9 @@ button:disabled { border: 0; font: inherit; font-weight: 600; background: #e8edf
 .warning { color: #804410; margin-bottom: 10px }
 #verify { font-size: .9rem }
 #digest { font-size: .89rem; color: #233750; user-select: all; margin: 3px 0 }
-h1 { white-space: pre-line }
+h1 { white-space: pre-line; overflow-wrap: anywhere }
+.intro > div { min-width: 0 }
+.row, .button, figcaption, nav { overflow-wrap: anywhere }
 nav { margin-left: auto }
 .languages { position: relative; margin-left: clamp(14px, 2.4vw, 32px); z-index: 1 }
 .languages button { padding: 0 11px; height: 40px; border: 0; border-radius: 9px; color: #33465a; font: 600 .88rem system-ui, sans-serif; background: transparent; cursor: pointer }
@@ -73,9 +76,9 @@ nav { margin-left: auto }
 #choices button[aria-pressed=true]::after { content: "✓"; float: right; padding-left: 18px }
 #language:hover, #language[aria-expanded=true], #choices button:hover, #choices [aria-pressed=true] { color: var(--blue); background: #e9f2fc }
 #choices button:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px }
-@media (max-width: 620px) {
+@media (max-width: 760px) {
   header { flex-wrap: wrap; gap: 14px; padding: 20px 0 }
-  nav { order: 1; width: 100%; font-size: .91rem; gap: 22px }
+  nav { order: 1; width: 100%; font-size: .91rem; gap: 10px 20px; flex-wrap: wrap }
   .languages { margin-left: auto }
   .languages button { height: 44px }
 }

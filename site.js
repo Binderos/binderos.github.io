@@ -29,7 +29,8 @@ dialog.addEventListener('click', () => dialog.close());
 
 function notes(entry) {
   const list = document.createElement('ul');
-  for (const change of (entry.changes[lang] || entry.changes.en)) {
+  list.lang = 'en';
+  for (const change of entry.changes.en) {
     const item = document.createElement('li');
     item.textContent = change;
     list.append(item);
@@ -47,8 +48,8 @@ function render({releases, preview}) {
         !/^[a-f0-9]{64}$/.test(item.sha256) ||
         !Number.isSafeInteger(item.bytes) || item.bytes <= 0 ||
         !Number.isFinite(Date.parse(item.built)) ||
-        !['de', 'en'].every(key => Array.isArray(item.changes[key]) && item.changes[key].length &&
-          item.changes[key].every(line => typeof line === 'string'))) throw Error();
+        !Array.isArray(item.changes.en) || !item.changes.en.length ||
+        !item.changes.en.every(line => typeof line === 'string' && line.trim())) throw Error();
   }
 
   const [current, ...older] = releases;
@@ -153,7 +154,7 @@ async function start() {
   try { preference = localStorage.getItem('language'); } catch {}
   const browser = navigator.languages.map(value => value.split('-')[0]).find(key => locales.includes(key));
   const initial = locales.includes(preference) ? preference : browser || 'en';
-  await select(initial).catch(() => select('de'));
+  await select(initial).catch(() => select('en'));
   picker.parentElement.hidden = false;
 }
 start();
