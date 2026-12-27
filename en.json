@@ -43,7 +43,7 @@
   "error": "Version information is unavailable. Please reload the page later.",
   "top": "Back to top",
   "inside": "What’s included in BinderOS?",
-  "tools": "GNOME inspired the familiar look. BinderOS uses its own interface instead of a ready-made desktop environment such as GNOME, LXDE or MATE. Labwc manages windows on Wayland. We write our tools in C17 and use GTK for the controls in many of our apps.",
+  "tools": "GNOME inspired the familiar look. BinderOS uses its own interface instead of a ready-made desktop environment such as GNOME, MATE, LXDE or Xfce. Labwc manages windows on Wayland. We write our tools in C17 and use GTK for the controls in many of our apps.",
   "languages": "One ISO includes both German and English. Choose a language under Settings → System, then sign out and back in.",
   "everyday": "Manage files, set up Wi-Fi and update apps without opening a terminal. The software manager lets you install programs from the Debian repositories."
 }
