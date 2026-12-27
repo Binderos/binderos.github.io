@@ -6,12 +6,13 @@
     "sha256": "906748aab1b5de962ea905dd39dbbdea10a17de300d101725b53232fa052b9d8",
     "changes": {
       "en": [
-        "The first live preview runs Labwc on Wayland with a centered taskbar.",
-        "The file manager, app launcher and system monitor are native applications.",
+        "The monochrome BinderOS logo appears on the taskbar and sign-in screen. Both light and dark modes use Fluent dark cursors.",
         "The live desktop starts in English with a US keyboard. You can change the language and keyboard layout separately.",
-        "The monochrome BinderOS logo appears on the taskbar and sign-in screen. Both light and dark modes use Fluent dark cursors."
+        "The file manager, app launcher and system monitor are native applications.",
+        "The first live preview runs Labwc on Wayland with a centered taskbar."
       ]
-    }
+    },
+    "channel": "Dev"
   },
   "releases": []
 }

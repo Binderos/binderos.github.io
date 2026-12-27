@@ -47,13 +47,22 @@ function notes(entry) {
   return list;
 }
 
+function newestFirst(left, right) {
+  const parts = item => item.version.split(/\.|-dev\./).map(BigInt);
+  const a = parts(left), b = parts(right);
+  for (let i = 0; i < a.length; i++) {
+    if (a[i] !== b[i]) return a[i] > b[i] ? -1 : 1;
+  }
+  return 0;
+}
+
 function render({releases, preview}) {
   if (!Array.isArray(releases)) throw Error();
   const available = releases.length > 0;
   if (!available && !preview) return;
   if (!available) releases = [preview];
   for (const item of releases) {
-    if (!/^(0|[1-9]\d*)(\.(0|[1-9]\d*)){2}-dev\.(0|[1-9]\d*)$/.test(item.version) ||
+    if (item.channel !== "Dev" || !/^(0|[1-9]\d*)(\.(0|[1-9]\d*)){2}-dev\.(0|[1-9]\d*)$/.test(item.version) ||
         !/^[a-f0-9]{64}$/.test(item.sha256) ||
         !Number.isSafeInteger(item.bytes) || item.bytes <= 0 ||
         !Number.isFinite(Date.parse(item.built)) ||
@@ -61,23 +70,23 @@ function render({releases, preview}) {
         !item.changes.en.every(line => typeof line === 'string' && line.trim())) throw Error();
   }
 
-  const [current, ...older] = releases;
+  const [current, ...older] = [...releases].sort(newestFirst);
   const {version, bytes, built, sha256} = current;
   const base = 'https://github.com/Binderos/binderos.github.io/releases/';
   const date = value => new Date(value).toLocaleDateString(lang, {timeZone: 'UTC'});
   const mb = (bytes / 1000000).toLocaleString(lang, {maximumFractionDigits: 2});
-  get('build').textContent = text.build + ' ' + version + ' · ' + date(built) + ' · ' + mb + ' MB';
+  get('build').textContent = current.channel + ' ' + version + ' · ' + date(built) + ' · ' + mb + ' MB';
   get('size').textContent = bytes.toLocaleString(lang) +
     ' ' + text.size;
 
   get('digest').textContent = sha256;
   get('verify').hidden = false;
-  get('version').textContent = text.version + ' ' + version;
+  get('version').textContent = current.channel + ' ' + version;
   get('history').replaceChildren(notes(current));
   for (const item of older) {
     const details = document.createElement('details');
     const summary = document.createElement('summary');
-    summary.textContent = text.version + ' ' + item.version + ' · ' + date(item.built);
+    summary.textContent = item.channel + ' ' + item.version + ' · ' + date(item.built);
     details.append(summary, notes(item));
     get('history').append(details);
   }
