@@ -23,6 +23,9 @@ h1 { margin: 18px 0 22px; font-size: clamp(2.5rem,4.35vw,4rem); line-height: 1.0
 #zoom svg { position: absolute; top: 12px; right: 12px; background: #fff; color: #344861; padding: 7px; border-radius: 7px; width: 34px; height: 34px }
 figcaption { margin-top: 20px; justify-content: center; column-gap: clamp(14px,2vw,32px); flex-wrap: wrap }
 figcaption a { color: var(--muted); font-weight: 500; padding: 7px 0; font-size: .9rem; border-bottom: 2px solid transparent }
+figcaption a:hover { text-decoration: none }
+figcaption a:not([aria-current]):hover { color: #263f5a }
+figcaption a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 3px }
 figcaption [aria-current] { color: var(--blue); border-color: currentColor }
 .row { border-top: 1px solid var(--line); display: grid; grid-template-columns: 39fr 61fr; gap: 5%; padding: 52px 0 60px; color: var(--muted) }
 .row > div { min-width: 0 }
