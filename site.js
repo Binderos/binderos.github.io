@@ -29,7 +29,7 @@ dialog.addEventListener('click', () => dialog.close());
 
 function notes(entry) {
   const list = document.createElement('ul');
-  for (const change of entry.changes[lang]) {
+  for (const change of (entry.changes[lang] || entry.changes.en)) {
     const item = document.createElement('li');
     item.textContent = change;
     list.append(item);
@@ -88,26 +88,72 @@ async function load(file) {
 }
 
 async function start() {
-  const [de, en, info] = await Promise.all([load('de'), load('en'), load('dev').catch(() => null)]);
-  const buttons = [...document.querySelectorAll('.languages button')];
-  function select(key) {
+  const [names, info] = await Promise.all([load('languages'), load('dev').catch(() => null)]);
+  const picker = get('language');
+  const locales = Object.keys(names);
+  const translations = new Map();
+  const choices = get('choices');
+  const group = picker.parentElement;
+  function toggle(open, focus = false) {
+    choices.hidden = !open;
+    picker.setAttribute('aria-expanded', String(open));
+    if (open) choices.querySelector('[aria-pressed=true]').focus();
+    else if (focus) picker.focus();
+  }
+  picker.addEventListener('click', () => toggle(choices.hidden));
+  document.addEventListener('click', event => {
+    if (!choices.hidden && !group.contains(event.target)) toggle(false);
+  });
+  group.addEventListener('focusout', event => {
+    if (!group.contains(event.relatedTarget)) toggle(false);
+  });
+  group.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !choices.hidden) toggle(false, true);
+    if (!['ArrowDown', 'ArrowUp', 'Home', 'End'].includes(event.key)) return;
+    event.preventDefault();
+    if (choices.hidden) return toggle(true);
+    const buttons = [...choices.children];
+    const next = buttons.indexOf(event.target) + (event.key === 'ArrowDown' ? 1 : -1);
+    const index = event.key === 'Home' ? 0 : event.key === 'End' ? buttons.length - 1 :
+      (next + buttons.length) % buttons.length;
+    buttons[index].focus();
+  });
+  for (const code of locales) {
+    const option = document.createElement('button');
+    option.type = 'button';
+    option.lang = code;
+    option.textContent = names[code];
+    option.addEventListener('click', async () => {
+      toggle(false, true);
+      try {
+        await select(code);
+        localStorage.setItem('language', lang);
+      } catch { /* Keep the last working language when offline. */ }
+    });
+    choices.append(option);
+  }
+  let requested;
+  async function select(key) {
+    requested = key;
+    if (!translations.has(key)) translations.set(key, await load(key));
+    if (requested !== key) return;
     lang = key;
-    text = key === 'de' ? de : en;
+    text = translations.get(key);
+    get('locale').textContent = key.toUpperCase();
+    picker.setAttribute('aria-label', text.language + ' · ' + names[key]);
+    for (const option of choices.children) option.setAttribute('aria-pressed', String(option.lang === key));
     document.documentElement.lang = key;
     document.querySelector('meta[name=description]').content = text.description;
     for (const node of document.querySelectorAll('[data-text]')) node.textContent = text[node.dataset.text];
     for (const node of document.querySelectorAll('[data-label]')) node.setAttribute('aria-label', text[node.dataset.label]);
-    for (const button of buttons) button.setAttribute('aria-pressed', String(button.lang === key));
     describe();
     try { render(info); } catch { get('state').textContent = text.error; }
   }
-  for (const button of buttons) button.addEventListener('click', () => {
-    select(button.lang);
-    try { localStorage.setItem('language', lang); } catch {}
-  });
   let preference;
   try { preference = localStorage.getItem('language'); } catch {}
-  const browser = navigator.languages.map(value => value.split('-')[0]).find(key => ['de', 'en'].includes(key));
-  select(['de', 'en'].includes(preference) ? preference : browser || 'en');
+  const browser = navigator.languages.map(value => value.split('-')[0]).find(key => locales.includes(key));
+  const initial = locales.includes(preference) ? preference : browser || 'en';
+  await select(initial).catch(() => select('de'));
+  picker.parentElement.hidden = false;
 }
 start();

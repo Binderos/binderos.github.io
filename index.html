@@ -7,21 +7,26 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="referrer" content="no-referrer">
   <title data-text="title">BinderOS</title>
-  <link rel="icon" href="mark.svg">
   <link rel="stylesheet" href="style.css">
   <script defer src="site.js"></script>
 </head>
 <body>
   <header>
-    <a class="brand" href="./"><img src="mark.svg" width="32" height="32" alt="">BinderOS</a>
+    <a class="brand" href="./">BinderOS</a>
     <nav data-label="navigation">
       <a href="#desktop" data-text="desktop"></a>
       <a href="#download" data-text="download"></a>
       <a href="#versionen" data-text="versions"></a>
     </nav>
-    <div class="languages" role="group" data-label="language">
-      <button lang="de" data-label="german">DE</button>
-      <button lang="en" data-label="english">EN</button>
+    <div class="languages" hidden>
+      <button id="language" type="button" aria-expanded="false" aria-controls="choices">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45">
+          <circle cx="10" cy="10" r="8"/><ellipse cx="10" cy="10" rx="3.6" ry="8"/><path d="M2 10h16"/>
+        </svg>
+        <span id="locale" aria-hidden="true"></span>
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12"><path d="m2 4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div id="choices" role="group" data-label="language" hidden></div>
     </div>
   </header>
   <main>

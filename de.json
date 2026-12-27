@@ -45,7 +45,5 @@
   "inside": "Was steckt in BinderOS?",
   "tools": "Die vertraute Optik ist von GNOME inspiriert. BinderOS verwendet weder die GNOME Shell noch LXDE oder MATE. Labwc verwaltet die Fenster unter Wayland. Unsere Werkzeuge schreiben wir in C17. Für die Bedienelemente vieler Apps nutzen wir GTK.",
   "languages": "Eine ISO enthält Deutsch und Englisch. Unter Einstellungen → System wählst du die Sprache und meldest dich anschließend neu an.",
-  "german": "Deutsch",
-  "english": "English",
   "everyday": "Dateien verwalten, WLAN einrichten und Apps aktualisieren kannst du per Klick. Die Softwareverwaltung bietet dir Programme aus den Debian-Paketquellen an."
 }

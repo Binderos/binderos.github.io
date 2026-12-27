@@ -1,9 +1,9 @@
 {
   "preview": {
     "version": "0.1.0-dev.0",
-    "built": "2026-12-27T18:18:45Z",
+    "built": "2026-12-27T18:37:10Z",
     "bytes": 330647552,
-    "sha256": "245a4b9af631414bc295d3f95430f298f62b5ed781e469e7087352e63695950e",
+    "sha256": "870acb1895fb1b99e87bc3216ced6d6f454cc39d4eee29830ebd7533fbd72a67",
     "changes": {
       "de": [
         "Die erste Live-Vorschau startet mit Labwc auf Wayland und einer zentrierten Taskleiste.",

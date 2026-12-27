@@ -47,8 +47,6 @@ dialog button { position: absolute; top: 8px; right: 8px; width: 40px; height: 4
   .row { padding: 34px 0; gap: 22px }
 }
 @media (max-width: 560px) {
-  header { flex-wrap: wrap; gap: 14px; padding: 20px 0 }
-  nav { width: 100%; font-size: .91rem; gap: 22px }
   .intro { padding-top: 24px }
   #zoom svg { top: 7px; right: 7px; width: 28px; height: 28px }
   figcaption { display: grid; grid-template-columns: auto auto; justify-content: space-around; text-align: center; margin-top: 14px }
@@ -63,11 +61,19 @@ button:disabled { border: 0; font: inherit; font-weight: 600; background: #e8edf
 #digest { font-size: .89rem; color: #233750; user-select: all; margin: 3px 0 }
 h1 { white-space: pre-line }
 nav { margin-left: auto }
-.languages { display: flex; margin-left: 32px; border-radius: 9px; background: #edf2f7; padding: 3px }
-.languages button { padding: 5px 9px; cursor: pointer; border: 0; color: #536378; font: 600 .82rem system-ui; background: none; border-radius: 7px }
-.languages [aria-pressed=true] { background: white; color: var(--blue); box-shadow: 0 1px 3px #1a364823 }
-@media (max-width: 560px) {
-  nav { order: 1 }
+.languages { position: relative; margin-left: clamp(14px, 2.4vw, 32px); z-index: 1 }
+.languages button { padding: 0 11px; height: 40px; border: 0; border-radius: 9px; color: #33465a; font: 600 .88rem system-ui, sans-serif; background: transparent; cursor: pointer }
+#language { display: flex; align-items: center; gap: .45rem; background: #f3f6fa }
+#language[aria-expanded=true] svg:last-child { transform: rotate(180deg) }
+#choices { position: absolute; right: 0; top: calc(100% + 7px); padding: 6px; min-width: 10rem; max-width: 86vw; max-height: 55vh; overflow: auto; border: 1px solid var(--line); border-radius: 12px; background: white; box-shadow: 0 6px 20px #173a681a }
+#choices button { display: block; width: 100%; min-width: max-content; text-align: left; font-weight: 500; font-size: .94rem }
+#choices button[aria-pressed=true]::after { content: "✓"; float: right; padding-left: 18px }
+#language:hover, #language[aria-expanded=true], #choices button:hover, #choices [aria-pressed=true] { color: var(--blue); background: #e9f2fc }
+#choices button:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px }
+@media (max-width: 620px) {
+  header { flex-wrap: wrap; gap: 14px; padding: 20px 0 }
+  nav { order: 1; width: 100%; font-size: .91rem; gap: 22px }
   .languages { margin-left: auto }
+  .languages button { height: 44px }
 }
 .try { display: inline-block; margin-top: 16px }
