@@ -21,8 +21,10 @@ jobs:
           node --check site.js
           python3 -m json.tool dev.json >/dev/null
           mkdir -p public/images
-          cp index.html mark.svg style.css site.js dev.json public/
+          python3 -B prepare.py
+          cp mark.svg style.css site.js dev.json de.json en.json public/
           cp images/{files,launcher,tasks,quick}.png public/images/
+          if test -d compliance; then cp -r compliance public/; fi
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
         with:
           path: public
