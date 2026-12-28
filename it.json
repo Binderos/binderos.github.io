@@ -29,9 +29,9 @@
   "stableISO": "Scarica l’ISO stabile",
   "test": "Prova la versione di sviluppo",
   "build": "Versione di prova",
-  "warning": "Questa versione di prova può contenere errori. Usala solo in una macchina virtuale come QEMU, senza collegare dischi fisici.",
+  "warning": "Questa versione di prova può contenere errori. Provala prima in una macchina virtuale. L’installazione cancella l’intero disco selezionato. Esegui prima un backup dei dati.",
   "pending": "Questa versione di prova non è ancora disponibile per il download.",
-  "live": "ISO live per QEMU · x86-64 · senza programma di installazione. Le modifiche si perdono al riavvio.",
+  "live": "ISO live con programma di installazione per x86-64. Le modifiche in modalità live vanno perse al riavvio.",
   "iso": "Scarica l’ISO di prova",
   "release": "Versione su GitHub",
   "digest": "SHA-256 dell’ISO di prova",
@@ -47,5 +47,9 @@
   "inside": "Cosa include BinderOS?",
   "tools": "L’aspetto familiare si ispira a GNOME. BinderOS usa una propria interfaccia al posto di un ambiente desktop già pronto come GNOME, MATE, LXDE o Xfce. Labwc gestisce le finestre su Wayland. Scriviamo gli strumenti in C17 e usiamo GTK per i controlli di molte applicazioni.",
   "languages": "La stessa ISO include inglese e tedesco. Scegli la lingua in Settings → System, poi esci dalla sessione e accedi di nuovo.",
-  "everyday": "Gestisci i file, configura il Wi-Fi e aggiorna le applicazioni senza aprire il terminale. Con il gestore software puoi installare programmi dai repository Debian."
+  "everyday": "Gestisci i file, configura il Wi-Fi e aggiorna le applicazioni senza aprire il terminale. Con il gestore software puoi installare programmi dai repository Debian.",
+  "previous": "Schermata precedente",
+  "next": "Schermata successiva",
+  "sources": "Sorgenti e licenze",
+  "hardware": "L’aggiornamento da Dev.20 a Dev.22 è riuscito su un ASUS C424 (NOSPIKE). Su questo modello l’audio interno resta disattivato. La sospensione non è stata verificata."
 }

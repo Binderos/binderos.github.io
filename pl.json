@@ -29,9 +29,9 @@
   "stableISO": "Pobierz stabilny obraz ISO",
   "test": "Wypróbuj wersję rozwojową",
   "build": "Wersja testowa",
-  "warning": "Ta wersja testowa może zawierać błędy. Uruchamiaj ją wyłącznie w maszynie wirtualnej, np. w QEMU, bez podłączania dysków fizycznych.",
+  "warning": "Ta wersja testowa może zawierać błędy. Wypróbuj ją najpierw na maszynie wirtualnej. Instalacja usuwa wszystkie dane z wybranego dysku. Wcześniej wykonaj kopię zapasową.",
   "pending": "Tej wersji testowej nie można jeszcze pobrać.",
-  "live": "Obraz ISO live dla QEMU · x86-64 · bez instalatora. Zmiany znikną po ponownym uruchomieniu.",
+  "live": "Obraz ISO z instalatorem dla x86-64. Zmiany w trybie live znikają po ponownym uruchomieniu.",
   "iso": "Pobierz testowy obraz ISO",
   "release": "Wydanie na GitHubie",
   "digest": "SHA-256 testowego obrazu ISO",
@@ -47,5 +47,9 @@
   "inside": "Co zawiera BinderOS?",
   "tools": "Znajomy wygląd pulpitu nawiązuje do GNOME. BinderOS ma własny interfejs zamiast gotowego środowiska graficznego, takiego jak GNOME, MATE, LXDE czy Xfce. Labwc zarządza oknami w systemie Wayland. Nasze narzędzia piszemy w C17, a elementy interfejsu wielu aplikacji tworzymy za pomocą GTK.",
   "languages": "Jeden obraz ISO zawiera język angielski i niemiecki. Wybierz język w Settings → System, a następnie wyloguj się i zaloguj ponownie.",
-  "everyday": "Zarządzaj plikami, skonfiguruj Wi-Fi i aktualizuj aplikacje bez otwierania terminala. Menedżer oprogramowania pozwala instalować programy z repozytoriów Debiana."
+  "everyday": "Zarządzaj plikami, skonfiguruj Wi-Fi i aktualizuj aplikacje bez otwierania terminala. Menedżer oprogramowania pozwala instalować programy z repozytoriów Debiana.",
+  "previous": "Poprzedni zrzut ekranu",
+  "next": "Następny zrzut ekranu",
+  "sources": "Kod źródłowy i licencje",
+  "hardware": "Na jednym komputerze ASUS C424 (NOSPIKE) udało się zaktualizować system z Dev.20 do Dev.22. Dźwięk wewnętrzny pozostaje wyłączony w tym modelu. Nie sprawdzono trybu uśpienia."
 }

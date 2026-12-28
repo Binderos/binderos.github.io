@@ -1,18 +1,16 @@
 {
   "preview": {
-    "version": "0.1.0-dev.0",
-    "built": "2026-12-27T20:03:45Z",
-    "bytes": 330895360,
-    "sha256": "906748aab1b5de962ea905dd39dbbdea10a17de300d101725b53232fa052b9d8",
+    "version": "0.1.0-dev.22",
+    "channel": "Dev",
+    "built": "2026-12-28T21:33:47Z",
+    "bytes": 351651840,
+    "sha256": "69947110125a952892091f7ec187892710a7f4909abac42276701f4667071f3a",
     "changes": {
       "en": [
-        "The monochrome BinderOS logo appears on the taskbar and sign-in screen. Both light and dark modes use Fluent dark cursors.",
-        "The live desktop starts in English with a US keyboard. You can change the language and keyboard layout separately.",
-        "The file manager, app launcher and system monitor are native applications.",
-        "The first live preview runs Labwc on Wayland with a centered taskbar."
+        "Administrators can use sudo in the terminal with their own password. Graphical tools still use Polkit.",
+        "Existing installations get sudo from Debian when updating BinderOS. Standard accounts keep their existing permissions."
       ]
-    },
-    "channel": "Dev"
+    }
   },
   "releases": []
 }

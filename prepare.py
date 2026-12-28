@@ -35,3 +35,54 @@ for asset in ["images/binderos.svg", "site.js", "style.css", *[f"images/{key}.pn
     digest = sha256(Path(asset).read_bytes()).hexdigest()[:12]
     html = html.replace(f'"{asset}"', f'"{asset}?v={digest}"')
 Path("public/index.html").write_text(html)
+
+
+# A private preview never enables downloads. A broken pointer must fail before
+# Pages replaces the last working site, even when edited outside the publisher.
+def validate_download():
+    from datetime import datetime
+    from urllib.request import urlopen
+
+    data = json.loads(Path("dev.json").read_text())
+    releases = data["releases"]
+    if not isinstance(releases, list):
+        raise ValueError("Invalid release list")
+    versions = {}
+    for entry in releases or [data["preview"]]:
+        version = entry["version"]
+        match = re.fullmatch(r"(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)-dev\.([1-9]\d*)", version, re.ASCII)
+        if not match or entry["channel"] != "Dev":
+            raise ValueError("Invalid Dev build")
+        key = tuple(map(int, match.groups()))
+        datetime.strptime(entry["built"], "%Y-%m-%dT%H:%M:%SZ")
+        if (key in versions or type(entry["bytes"]) is not int or entry["bytes"] <= 0
+                or not re.fullmatch("[a-f0-9]{64}", entry["sha256"])
+                or not isinstance(entry["changes"]["en"], list) or not entry["changes"]["en"]
+                or not all(isinstance(s, str) and s.strip() for s in entry["changes"]["en"])):
+            raise ValueError("Invalid or duplicate release metadata")
+        versions[key] = entry
+    if not releases:
+        return
+    current = versions[max(versions)]
+    version = current["version"]
+    tag = "v" + version
+    if not (Path("compliance") / tag / "index.html").is_file():
+        raise ValueError("Missing sources and license page")
+    base = "https://github.com/Binderos/binderos.github.io/releases/download/" + tag + "/"
+    filename = "BinderOS-" + version + "-x86_64.iso"
+    with urlopen(base + filename + ".sha256", timeout=60) as checksum:
+        if checksum.read(512) != (current["sha256"] + "  " + filename + "\n").encode():
+            raise ValueError("Unexpected checksum file")
+    digest = sha256()
+    size = 0
+    with urlopen(base + filename, timeout=180) as iso:
+        while chunk := iso.read(1024 * 1024):
+            size += len(chunk)
+            if size > current["bytes"]:
+                raise ValueError("Oversized download")
+            digest.update(chunk)
+    if size != current["bytes"] or digest.hexdigest() != current["sha256"]:
+        raise ValueError("Public ISO mismatch")
+
+
+validate_download()

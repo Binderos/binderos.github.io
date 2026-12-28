@@ -29,9 +29,9 @@
   "stableISO": "Télécharger l’ISO stable",
   "test": "Essayer la version de développement",
   "build": "Version de test",
-  "warning": "Cette version de test peut contenir des erreurs. Essayez-la uniquement dans une machine virtuelle comme QEMU, sans y connecter de disque physique.",
+  "warning": "Cette version de test peut contenir des erreurs. Essayez-la d’abord dans une machine virtuelle. L’installation efface tout le disque sélectionné. Sauvegardez vos données au préalable.",
   "pending": "Cette version de test n’est pas encore disponible au téléchargement.",
-  "live": "ISO live pour QEMU · x86-64 · sans programme d’installation. Les modifications sont perdues au redémarrage.",
+  "live": "ISO live avec programme d’installation pour x86-64. Les modifications en mode live sont perdues au redémarrage.",
   "iso": "Télécharger l’ISO de test",
   "release": "Version sur GitHub",
   "digest": "SHA-256 de l’ISO de test",
@@ -47,5 +47,9 @@
   "inside": "Que contient BinderOS ?",
   "tools": "GNOME a inspiré cette apparence familière. BinderOS utilise sa propre interface à la place d’un environnement de bureau prêt à l’emploi comme GNOME, MATE, LXDE ou Xfce. Labwc gère les fenêtres sous Wayland. Nous écrivons nos outils en C17 et utilisons GTK pour les commandes de nombreuses applications.",
   "languages": "La même ISO propose l’anglais et l’allemand. Choisissez la langue dans Settings → System, puis fermez et rouvrez votre session.",
-  "everyday": "Gérez vos fichiers, configurez le Wi-Fi et mettez vos applications à jour sans ouvrir de terminal. Le gestionnaire de logiciels permet d’installer les programmes des dépôts Debian."
+  "everyday": "Gérez vos fichiers, configurez le Wi-Fi et mettez vos applications à jour sans ouvrir de terminal. Le gestionnaire de logiciels permet d’installer les programmes des dépôts Debian.",
+  "previous": "Capture précédente",
+  "next": "Capture suivante",
+  "sources": "Sources et licences",
+  "hardware": "La mise à jour de Dev.20 vers Dev.22 a réussi sur un ASUS C424 (NOSPIKE). Le son interne reste désactivé sur ce modèle. La mise en veille n’a pas été testée."
 }

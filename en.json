@@ -29,9 +29,9 @@
   "stableISO": "Download stable ISO",
   "test": "Try the development build",
   "build": "Test build",
-  "warning": "This test build may contain bugs. Please try it only in a virtual machine such as QEMU, without attaching any physical drives.",
+  "warning": "This test build may contain bugs. Try it in a virtual machine first. Installation erases the entire selected drive. Back up your data first.",
   "pending": "This test build is not yet available for download.",
-  "live": "Live ISO for QEMU · x86-64 · no installer. Changes are lost on restart.",
+  "live": "Live ISO with an installer for x86-64. Changes in live mode are lost on restart.",
   "iso": "Download test ISO",
   "release": "Release on GitHub",
   "digest": "Test ISO SHA-256",
@@ -47,5 +47,9 @@
   "inside": "What’s included in BinderOS?",
   "tools": "GNOME inspired the familiar look. BinderOS uses its own interface instead of a ready-made desktop environment such as GNOME, MATE, LXDE or Xfce. Labwc manages windows on Wayland. We write our tools in C17 and use GTK for the controls in many of our apps.",
   "languages": "One ISO includes both German and English. Choose a language under Settings → System, then sign out and back in.",
-  "everyday": "Manage files, set up Wi-Fi and update apps without opening a terminal. The software manager lets you install programs from the Debian repositories."
+  "everyday": "Manage files, set up Wi-Fi and update apps without opening a terminal. The software manager lets you install programs from the Debian repositories.",
+  "previous": "Previous screenshot",
+  "next": "Next screenshot",
+  "sources": "Sources and licenses",
+  "hardware": "One ASUS C424 (NOSPIKE) was successfully updated from Dev.20 to Dev.22. Internal audio remains disabled on that model. Sleep is untested."
 }

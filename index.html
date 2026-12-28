@@ -74,11 +74,13 @@
         </div>
         <div id="verify" hidden><span data-text="digest"></span>
           <code id="digest"></code>
+          <a id="sources" hidden data-text="sources"></a>
           <a id="checksum" hidden data-text="checksum"></a>
         </div>
         <details><summary data-text="method"></summary>
           <p id="size"></p>
           <p data-text="environment"></p>
+          <p data-text="hardware"></p>
         </details>
       </div>
     </section>
@@ -88,6 +90,16 @@
     </section>
   </main>
   <footer><span>BinderOS</span><a href="#desktop"><span data-text="top"></span> ↑</a></footer>
-  <dialog data-label="dialog"><button data-label="close" autofocus>×</button><img alt=""></dialog>
+  <dialog data-label="dialog" aria-describedby="position">
+    <button id="close" data-label="close" autofocus>×</button>
+    <button id="previous" data-label="previous" aria-keyshortcuts="ArrowLeft">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg>
+    </button>
+    <img alt="" draggable="false">
+    <span id="position" role="status" aria-atomic="true"></span>
+    <button id="next" data-label="next" aria-keyshortcuts="ArrowRight">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg>
+    </button>
+  </dialog>
 </body>
 </html>

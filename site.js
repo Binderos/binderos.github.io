@@ -13,28 +13,71 @@ const dialog = document.querySelector('dialog');
 const screens = [...document.querySelectorAll('figcaption a')];
 let text, lang;
 let currentScreen = 0;
-const describe = () => {
-  get('screen').alt = text[screens[currentScreen].dataset.text + 'Alt'];
-};
+const enlarged = dialog.querySelector('img');
+function describe() {
+  const name = screens[currentScreen].dataset.text;
+  get('screen').alt = text[name + 'Alt'];
+  get('position').textContent = text[name] + ' · ' + (currentScreen + 1) + ' / ' + screens.length;
+  if (dialog.open) {
+    enlarged.alt = get('screen').alt;
+    enlarged.src = get('screen').src;
+  }
+}
 
-screens.forEach((link, index) => link.addEventListener('click', event => {
-  if (!text) return;
-  event.preventDefault();
+function showScreen(index) {
+  currentScreen = (index + screens.length) % screens.length;
+  const link = screens[currentScreen];
   screens.forEach(item => item.removeAttribute('aria-current'));
   link.setAttribute('aria-current', 'true');
   get('screen').src = get('zoom').href = link.href;
-  currentScreen = index;
   describe();
+}
+
+screens.forEach((link, index) => link.addEventListener('click', event => {
+  if (!text || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  event.preventDefault();
+  showScreen(index);
 }));
 
 get('zoom').addEventListener('click', event => {
-  if (!text || !dialog.showModal) return;
+  if (!text || !dialog.showModal || event.ctrlKey || event.metaKey || event.shiftKey) return;
   event.preventDefault();
-  dialog.querySelector('img').src = get('screen').src;
-  dialog.querySelector('img').alt = get('screen').alt;
   dialog.showModal();
+  describe();
 });
-dialog.addEventListener('click', () => dialog.close());
+get('previous').onclick = () => showScreen(currentScreen - 1);
+get('next').onclick = () => showScreen(currentScreen + 1);
+get('close').onclick = () => dialog.close();
+dialog.addEventListener('click', event => {
+  if (event.target === dialog) dialog.close();
+});
+dialog.addEventListener('keydown', event => {
+  if (event.altKey || event.ctrlKey || event.metaKey) return;
+  if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+  event.preventDefault();
+  showScreen(currentScreen + (event.key === 'ArrowLeft' ? -1 : 1));
+});
+
+// Keep vertical scrolling and pinch zoom native. Ignore multi-touch gestures.
+let swipe;
+enlarged.addEventListener('touchstart', event => {
+  swipe = event.touches.length === 1 ? event.touches[0] : null;
+}, {passive: true});
+enlarged.addEventListener('touchcancel', () => { swipe = null; });
+enlarged.addEventListener('touchend', event => {
+  const start = swipe;
+  swipe = null;
+  if (!start || event.touches.length || window.visualViewport?.scale > 1) return;
+  const end = event.changedTouches[0];
+  const dx = end.clientX - start.clientX;
+  if (Math.abs(dx) >= 40 && Math.abs(dx) > 1.5 * Math.abs(end.clientY - start.clientY)) {
+    showScreen(currentScreen + (dx < 0 ? 1 : -1));
+  }
+});
+dialog.addEventListener('close', () => {
+  swipe = null;
+  get('zoom').focus({preventScroll: true});
+});
 
 function notes(entry) {
   const list = document.createElement('ul');
@@ -62,7 +105,7 @@ function render({releases, preview}) {
   if (!available && !preview) return;
   if (!available) releases = [preview];
   for (const item of releases) {
-    if (item.channel !== "Dev" || !/^(0|[1-9]\d*)(\.(0|[1-9]\d*)){2}-dev\.(0|[1-9]\d*)$/.test(item.version) ||
+    if (item.channel !== "Dev" || !/^(0|[1-9]\d*)(\.(0|[1-9]\d*)){2}-dev\.[1-9]\d*$/.test(item.version) ||
         !/^[a-f0-9]{64}$/.test(item.sha256) ||
         !Number.isSafeInteger(item.bytes) || item.bytes <= 0 ||
         !Number.isFinite(Date.parse(item.built)) ||
@@ -96,6 +139,8 @@ function render({releases, preview}) {
   get('iso').href = base + 'download/v' + version + '/BinderOS-' + version + '-x86_64.iso';
   get('iso').removeAttribute('aria-disabled');
   get('release').href = base + 'tag/v' + version;
+  get('sources').href = 'compliance/v' + version + '/';
+  get('sources').hidden = false;
   get('checksum').href = get('iso').href + '.sha256';
   get('checksum').hidden = get('release').hidden = false;
 }

@@ -29,9 +29,9 @@
   "stableISO": "Stabile ISO herunterladen",
   "test": "Entwicklungsversion testen",
   "build": "Testbuild",
-  "warning": "Dieser Teststand kann Fehler enthalten. Probiere ihn bitte nur in einer virtuellen Maschine wie QEMU aus. Verbinde dabei keine echten Laufwerke mit der virtuellen Maschine.",
+  "warning": "Testversion mit möglichen Fehlern. Probiere sie zuerst in einer virtuellen Maschine aus. Die Installation löscht das gewählte Laufwerk vollständig. Sichere deine Daten vorher.",
   "pending": "Dieser Testbuild ist noch nicht zum Download freigegeben.",
-  "live": "Live-ISO für QEMU · x86-64 · ohne Installer. Änderungen gehen beim Neustart verloren.",
+  "live": "Live-ISO mit Installer für x86-64. Änderungen im Live-Modus gehen beim Neustart verloren.",
   "iso": "Test-ISO herunterladen",
   "release": "Release auf GitHub",
   "digest": "SHA-256 der Test-ISO",
@@ -47,5 +47,9 @@
   "inside": "Was steckt in BinderOS?",
   "tools": "Die vertraute Optik ist von GNOME inspiriert. BinderOS setzt nicht auf eine fertige Desktop-Umgebung wie GNOME, MATE, LXDE oder Xfce. Stattdessen nutzt es seine eigene Oberfläche. Labwc verwaltet die Fenster unter Wayland. Unsere Werkzeuge schreiben wir in C17. Für die Bedienelemente vieler Apps nutzen wir GTK.",
   "languages": "Eine ISO enthält Deutsch und Englisch. Unter Einstellungen → System wählst du die Sprache und meldest dich anschließend neu an.",
-  "everyday": "Dateien verwalten, WLAN einrichten und Apps aktualisieren kannst du per Klick. Die Softwareverwaltung bietet dir Programme aus den Debian-Paketquellen an."
+  "everyday": "Dateien verwalten, WLAN einrichten und Apps aktualisieren kannst du per Klick. Die Softwareverwaltung bietet dir Programme aus den Debian-Paketquellen an.",
+  "previous": "Vorheriges Bild",
+  "next": "Nächstes Bild",
+  "sources": "Quellen und Lizenzen",
+  "hardware": "Auf einem ASUS C424 (NOSPIKE) wurde Dev.20 erfolgreich auf Dev.22 aktualisiert. Der interne Ton bleibt dort deaktiviert. Standby ist ungeprüft."
 }
