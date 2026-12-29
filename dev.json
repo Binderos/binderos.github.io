@@ -1,6 +1,22 @@
 {
   "releases": [
     {
+      "version": "0.1.0-dev.27",
+      "channel": "Dev",
+      "built": "2026-12-29T13:57:30Z",
+      "bytes": 357187584,
+      "sha256": "435e5661576c3efb5d50619973c44fa67417ac8f3ab9a91f479a2a21a49fa455",
+      "changes": {
+        "en": [
+          "Text Editor and Images now specify the physical sheet orientation for single-page-per-sheet CUPS jobs.",
+          "Software and Setup now list devices with their driver status. Expand a row for technical details and review recommended firmware together.",
+          "Press Ctrl+C in Screenshot to save the selected image and copy it to the clipboard.",
+          "The calendar draws a clean ring around the selected day while keeping note markers visible.",
+          "Files, Software and the panel now separate tab handling, update status and input events from the rest of their interfaces."
+        ]
+      }
+    },
+    {
       "version": "0.1.0-dev.26",
       "channel": "Dev",
       "built": "2026-12-29T11:48:29Z",
