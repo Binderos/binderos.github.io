@@ -1,6 +1,23 @@
 {
   "releases": [
     {
+      "version": "0.1.0-dev.26",
+      "channel": "Dev",
+      "built": "2026-12-29T11:48:29Z",
+      "bytes": 357189632,
+      "sha256": "cf771c0c7492f02d0f15f74e8efa14124dd2c52314711c62951d40f571ff4fa9",
+      "changes": {
+        "en": [
+          "The live image adds Wi-Fi support for selected Realtek, MediaTek, Qualcomm and Broadcom adapters. Setup and Software can check for additional Debian firmware.",
+          "Software checks for updates when the network becomes available and accepts descriptive repository metadata used by ChatGPT.",
+          "Open Quick Settings from the shared status area to see connections, power and available audio or brightness controls.",
+          "The editor and image viewer offer paper size and orientation choices. The panel shows pending print jobs when printing support is installed.",
+          "Screenshots are also copied as PNG images. Files shows a lighter drag preview and supports closing tabs with the middle mouse button.",
+          "Calendar highlights now follow the day numbers. Notifications and hardware details use a simpler layout."
+        ]
+      }
+    },
+    {
       "version": "0.1.0-dev.25",
       "channel": "Dev",
       "built": "2026-12-29T09:32:41Z",
