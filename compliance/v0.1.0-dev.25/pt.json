@@ -1,0 +1,18 @@
+{
+  "title": "Código-fonte e licenças",
+  "language": "Idioma",
+  "test": "Esta versão de teste pode conter erros. Experimente-a primeiro numa máquina virtual. A instalação apaga todo o disco selecionado. Faça antes uma cópia de segurança dos seus dados. ISO live com instalador para x86-64. As alterações no modo live perdem-se ao reiniciar. A atualização da Dev.20 para a Dev.22 foi bem-sucedida num ASUS C424 (NOSPIKE). O áudio interno continua desativado neste modelo. A suspensão ainda não foi testada.",
+  "trust": "A chave temporária de Dev expira a 10 de janeiro de 2027 às 23:04 UTC. As atualizações posteriores não estão garantidas.",
+  "how": "Descarregue os dois arquivos Debian para a mesma pasta. O guia de compilação explica como extrair e verificar o código-fonte de cada pacote. As licenças e as notas de versão mantêm o idioma original.",
+  "main": "Código-fonte do Debian",
+  "updates": "Código-fonte das atualizações e correções de segurança do Debian",
+  "notices": "Licenças, créditos e fontes dos cursores",
+  "guide": "Guia de compilação, scripts e configuração",
+  "packages": "Índice de pacotes e código-fonte",
+  "firmware": "Ficheiros de firmware e condições",
+  "sums": "Somas de verificação",
+  "iso": "ISO correspondente",
+  "terms": "O firmware é fornecido em formato binário sem alterações. Consulte as condições de cada ficheiro no arquivo de licenças. A lista de firmware inclui os nomes originais e as somas de verificação.",
+  "back": "Voltar às transferências",
+  "bytes": "bytes"
+}

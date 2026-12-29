@@ -1,0 +1,18 @@
+{
+  "title": "Sorgenti e licenze",
+  "language": "Lingua",
+  "test": "Questa versione di prova può contenere errori. Provala prima in una macchina virtuale. L’installazione cancella l’intero disco selezionato. Esegui prima un backup dei dati. ISO live con programma di installazione per x86-64. Le modifiche in modalità live vanno perse al riavvio. L’aggiornamento da Dev.20 a Dev.22 è riuscito su un ASUS C424 (NOSPIKE). Su questo modello l’audio interno resta disattivato. La sospensione non è stata verificata.",
+  "trust": "La chiave temporanea di Dev scade il 10 gennaio 2027 alle 23:04 UTC. Gli aggiornamenti successivi non sono garantiti.",
+  "how": "Scarica entrambi gli archivi Debian nella stessa cartella. La guida alla compilazione spiega come estrarre e verificare i sorgenti di ogni pacchetto. Le licenze e le note di rilascio restano nella lingua originale.",
+  "main": "Sorgenti Debian",
+  "updates": "Sorgenti degli aggiornamenti e delle correzioni di sicurezza Debian",
+  "notices": "Licenze, riconoscimenti e sorgenti dei cursori",
+  "guide": "Guida alla compilazione, script e configurazione",
+  "packages": "Indice dei pacchetti e dei sorgenti",
+  "firmware": "File del firmware e condizioni",
+  "sums": "Somme di controllo",
+  "iso": "ISO corrispondente",
+  "terms": "Il firmware è fornito in formato binario senza modifiche. L’archivio delle licenze contiene le condizioni per ogni file. L’elenco del firmware indica i nomi originali e le somme di controllo.",
+  "back": "Torna ai download",
+  "bytes": "byte"
+}

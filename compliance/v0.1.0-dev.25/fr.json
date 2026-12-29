@@ -1,0 +1,18 @@
+{
+  "title": "Sources et licences",
+  "language": "Langue",
+  "test": "Cette version de test peut contenir des erreurs. Essayez-la d’abord dans une machine virtuelle. L’installation efface tout le disque sélectionné. Sauvegardez vos données au préalable. ISO live avec programme d’installation pour x86-64. Les modifications en mode live sont perdues au redémarrage. La mise à jour de Dev.20 vers Dev.22 a réussi sur un ASUS C424 (NOSPIKE). Le son interne reste désactivé sur ce modèle. La mise en veille n’a pas été testée.",
+  "trust": "La clé Dev temporaire expire le 10 janvier 2027 à 23 h 04 UTC. Les mises à jour ultérieures ne sont pas garanties.",
+  "how": "Téléchargez les deux archives Debian dans le même dossier. Le guide de compilation explique comment extraire et vérifier les sources de chaque paquet. Les licences et les notes de version restent dans leur langue d’origine.",
+  "main": "Sources Debian",
+  "updates": "Sources des mises à jour et correctifs de sécurité Debian",
+  "notices": "Licences, crédits et sources des curseurs",
+  "guide": "Guide de compilation, scripts et configuration",
+  "packages": "Index des paquets et des sources",
+  "firmware": "Fichiers des micrologiciels et conditions",
+  "sums": "Sommes de contrôle",
+  "iso": "Image ISO correspondante",
+  "terms": "Les micrologiciels sont fournis sous forme binaire sans modification. Consultez les conditions de chaque fichier dans les licences. La liste des micrologiciels indique les noms d’origine et les sommes de contrôle.",
+  "back": "Retour aux téléchargements",
+  "bytes": "octets"
+}
