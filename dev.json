@@ -1,6 +1,19 @@
 {
   "releases": [
     {
+      "version": "0.1.0-dev.28",
+      "channel": "Dev",
+      "built": "2026-12-29T14:54:00Z",
+      "bytes": 357199872,
+      "sha256": "7a9b8f3d500a2013d1e6cfb507dab6293854ecfd43560ff2ded616097bd363f8",
+      "changes": {
+        "en": [
+          "Text Editor and Images check the selected print queue for color and quality settings, with a monochrome fallback when the color mode is unknown.",
+          "Print jobs skip empty options and validate quality and finishing values before sending them to CUPS."
+        ]
+      }
+    },
+    {
       "version": "0.1.0-dev.27",
       "channel": "Dev",
       "built": "2026-12-29T13:57:30Z",
