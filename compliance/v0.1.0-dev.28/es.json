@@ -1,0 +1,18 @@
+{
+  "title": "Fuentes y licencias",
+  "language": "Idioma",
+  "test": "Esta versión de prueba puede contener errores. Pruébala primero en una máquina virtual. La instalación borra todo el disco seleccionado. Haz antes una copia de seguridad. ISO en vivo con instalador para x86-64. Los cambios en modo en vivo se pierden al reiniciar. La actualización de Dev.20 a Dev.22 funcionó en un ASUS C424 (NOSPIKE). El audio interno sigue desactivado en ese modelo. No se ha probado la suspensión.",
+  "trust": "La clave temporal de Dev caduca el 10 de enero de 2027 a las 23:04 UTC. No se garantizan actualizaciones posteriores.",
+  "how": "Descarga ambos archivos de Debian en la misma carpeta. La guía de compilación explica cómo extraer y verificar las fuentes de cada paquete. Las licencias y las notas de versión conservan su idioma original.",
+  "main": "Fuentes de Debian",
+  "updates": "Fuentes de actualizaciones y parches de seguridad de Debian",
+  "notices": "Licencias, créditos y fuentes de los cursores",
+  "guide": "Guía de compilación, scripts y configuración",
+  "packages": "Índice de paquetes y fuentes",
+  "firmware": "Archivos de firmware y condiciones",
+  "sums": "Sumas de verificación",
+  "iso": "ISO correspondiente",
+  "terms": "El firmware se distribuye en formato binario sin modificar. El archivo de licencias contiene las condiciones de cada fichero. La lista de firmware indica los nombres originales y las sumas de verificación.",
+  "back": "Volver a las descargas",
+  "bytes": "bytes"
+}

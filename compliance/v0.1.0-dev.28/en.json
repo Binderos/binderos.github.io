@@ -1,0 +1,18 @@
+{
+  "title": "Sources and notices",
+  "language": "Language",
+  "test": "This test build may contain bugs. Try it in a virtual machine first. Installation erases the entire selected drive. Back up your data first. Live ISO with an installer for x86-64. Changes in live mode are lost on restart. One ASUS C424 (NOSPIKE) was successfully updated from Dev.20 to Dev.22. Internal audio remains disabled on that model. Sleep is untested.",
+  "trust": "The temporary Dev key expires on 10 January 2027 at 23:04 UTC. Updates beyond that date are not guaranteed.",
+  "how": "Download both Debian archives into one folder. The build guide explains how to extract and verify the source for each package. License texts and the changelog retain their original languages.",
+  "main": "Debian sources",
+  "updates": "Debian updates and security sources",
+  "notices": "Licenses, credits and cursor sources",
+  "guide": "Build guide, scripts and configuration",
+  "packages": "Package and source index",
+  "firmware": "Firmware files and terms",
+  "sums": "Checksums",
+  "iso": "ISO reference",
+  "terms": "Firmware is supplied as unmodified binaries. See the license archive for the terms of each file. The firmware list identifies the original names and checksums.",
+  "back": "Back to downloads",
+  "bytes": "bytes"
+}
