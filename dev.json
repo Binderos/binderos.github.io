@@ -1,6 +1,21 @@
 {
   "releases": [
     {
+      "version": "0.1.0-dev.29",
+      "channel": "Dev",
+      "built": "2026-12-29T16:10:33Z",
+      "bytes": 367417344,
+      "sha256": "86c919bf2b77aab5f14c4ff0f837bb6304f9e6c02e5aa141ed49071379ff6f2f",
+      "changes": {
+        "en": [
+          "Noto Color Emoji is included in the live image and installed with the system update.",
+          "Home and Trash remember their positions on the desktop grid.",
+          "Desktop files and folders offer the same common actions as Files, including rename, copy, move to trash and properties.",
+          "Drag previews use the desktop artwork and center the icon under the pointer."
+        ]
+      }
+    },
+    {
       "version": "0.1.0-dev.28",
       "channel": "Dev",
       "built": "2026-12-29T14:54:00Z",
