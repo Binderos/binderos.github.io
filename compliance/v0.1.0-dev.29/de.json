@@ -1,0 +1,18 @@
+{
+  "title": "Quellen und Lizenzhinweise",
+  "language": "Sprache",
+  "test": "Testversion mit möglichen Fehlern. Probiere sie zuerst in einer virtuellen Maschine aus. Die Installation löscht das gewählte Laufwerk vollständig. Sichere deine Daten vorher. Live-ISO mit Installer für x86-64. Änderungen im Live-Modus gehen beim Neustart verloren. Auf einem ASUS C424 (NOSPIKE) wurde Dev.20 erfolgreich auf Dev.22 aktualisiert. Der interne Ton bleibt dort deaktiviert. Standby ist ungeprüft.",
+  "trust": "Der vorläufige Dev-Schlüssel läuft am 10. Januar 2027 um 23:04 UTC ab. Spätere Updates sind nicht zugesichert.",
+  "how": "Lade beide Debian-Archive in denselben Ordner. Die Bauanleitung erklärt, wie du die Quellen jedes Pakets entpackst und prüfst. Lizenztexte und Änderungsnotizen bleiben in der Originalsprache.",
+  "main": "Debian-Quellen",
+  "updates": "Debian-Updates und Sicherheitsquellen",
+  "notices": "Lizenzen, Urheber und Cursorquellen",
+  "guide": "Bauanleitung, Skripte und Konfiguration",
+  "packages": "Paket- und Quellenverzeichnis",
+  "firmware": "Firmwaredateien und Bedingungen",
+  "sums": "Prüfsummen",
+  "iso": "Zugehörige ISO",
+  "terms": "Die Firmware wird unverändert in Binärform mitgeliefert. Im Lizenzarchiv stehen die Bedingungen je Datei. Die Firmwareliste enthält Originalnamen und Prüfsummen.",
+  "back": "Zurück zum Download",
+  "bytes": "Byte"
+}
