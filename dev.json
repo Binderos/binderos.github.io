@@ -1,16 +1,21 @@
 {
-  "preview": {
-    "version": "0.1.0-dev.22",
-    "channel": "Dev",
-    "built": "2026-12-28T21:33:47Z",
-    "bytes": 351651840,
-    "sha256": "69947110125a952892091f7ec187892710a7f4909abac42276701f4667071f3a",
-    "changes": {
-      "en": [
-        "Administrators can use sudo in the terminal with their own password. Graphical tools still use Polkit.",
-        "Existing installations get sudo from Debian when updating BinderOS. Standard accounts keep their existing permissions."
-      ]
+  "releases": [
+    {
+      "version": "0.1.0-dev.25",
+      "channel": "Dev",
+      "built": "2026-12-29T09:32:41Z",
+      "bytes": 352055296,
+      "sha256": "d0b044ea5d5e46c9d401f87547de9b53562fc254df7b9b46943319e74a8bc67d",
+      "changes": {
+        "en": [
+          "Create and arrange files on the desktop. Track and cancel long transfers from the Files sidebar.",
+          "Manage additional HTTPS sources in Packages. Install individual packages from unverified sources only after an explicit risk warning and approval.",
+          "Review system information in Settings, adjust mouse and touchpad options and inspect hardware and logs with Devices and Logs.",
+          "Save a short note for a date and jump directly to a month in Calendar. Use Calculator for everyday calculations.",
+          "Print text and images with Ctrl+P. Add driverless IPP printers with the optional CUPS service.",
+          "Preview notifications above the panel, format idle unpartitioned USB sticks and sign in with a refreshed login screen."
+        ]
+      }
     }
-  },
-  "releases": []
+  ]
 }
