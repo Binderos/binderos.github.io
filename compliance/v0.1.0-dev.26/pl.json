@@ -1,0 +1,18 @@
+{
+  "title": "Źródła i licencje",
+  "language": "Język",
+  "test": "Ta wersja testowa może zawierać błędy. Wypróbuj ją najpierw na maszynie wirtualnej. Instalacja usuwa wszystkie dane z wybranego dysku. Wcześniej wykonaj kopię zapasową. Obraz ISO z instalatorem dla x86-64. Zmiany w trybie live znikają po ponownym uruchomieniu. Na jednym komputerze ASUS C424 (NOSPIKE) udało się zaktualizować system z Dev.20 do Dev.22. Dźwięk wewnętrzny pozostaje wyłączony w tym modelu. Nie sprawdzono trybu uśpienia.",
+  "trust": "Tymczasowy klucz Dev wygasa 10 stycznia 2027 r. o 23:04 UTC. Późniejsze aktualizacje nie są gwarantowane.",
+  "how": "Pobierz oba archiwa Debiana do jednego folderu. Instrukcja kompilacji wyjaśnia, jak rozpakować i sprawdzić źródła każdego pakietu. Licencje i informacje o zmianach pozostają w językach oryginału.",
+  "main": "Źródła Debiana",
+  "updates": "Źródła aktualizacji i poprawek bezpieczeństwa Debiana",
+  "notices": "Licencje, autorzy i źródła kursorów",
+  "guide": "Instrukcja kompilacji, skrypty i konfiguracja",
+  "packages": "Wykaz pakietów i źródeł",
+  "firmware": "Pliki oprogramowania układowego i warunki",
+  "sums": "Sumy kontrolne",
+  "iso": "Powiązany obraz ISO",
+  "terms": "Oprogramowanie układowe jest dostarczane w niezmienionej postaci binarnej. Warunki dla każdego pliku znajdują się w archiwum licencji. Wykaz zawiera oryginalne nazwy i sumy kontrolne.",
+  "back": "Wróć do pobierania",
+  "bytes": "bajtów"
+}
